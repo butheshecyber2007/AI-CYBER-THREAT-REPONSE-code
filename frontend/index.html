@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Cyber Threat Response - Admin Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+    <div class="login-container gloss-effect">
+        <div class="logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shield-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <h2>AI THREAT-OPS</h2>
+        </div>
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <div class="input-group">
+                <label for="username">ADMIN ID</label>
+                <input type="text" id="username" placeholder="Enter System ID" required>
+            </div>
+            <div class="input-group">
+                <label for="password">ACCESS CODE</label>
+                <input type="password" id="password" placeholder="Enter Access Code" required>
+            </div>
+            <button type="submit" class="cyber-btn">INITIALIZE SYSTEM</button>
+        </form>
+    </div>
+
+    <script>
+        function handleLogin(e) {
+            e.preventDefault();
+            // In a real scenario, we'd validate against the API, but for this demo, proceed to dashboard
+            window.location.href = '/dashboard';
+        }
+    </script>
+</body>
+</html>

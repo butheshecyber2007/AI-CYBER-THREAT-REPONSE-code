@@ -1,0 +1,177 @@
+# ------------------------------
+# COMMENTS
+# ------------------------------
+# Lines starting with # are comments
+
+# ------------------------------
+# IGNORE SINGLE FILE
+# ------------------------------
+secret.txt
+
+# ------------------------------
+# IGNORE FILES BY EXTENSION
+# ------------------------------
+*.log
+*.tmp
+*.cache
+*.bak
+
+# ------------------------------
+# IGNORE MULTIPLE EXTENSIONS
+# ------------------------------
+*.log
+*.out
+*.err
+
+# ------------------------------
+# IGNORE DIRECTORY
+# ------------------------------
+node_modules/
+dist/
+build/
+coverage/
+
+# ------------------------------
+# IGNORE DIRECTORY ANYWHERE
+# ------------------------------
+**/temp/
+**/cache/
+
+# ------------------------------
+# IGNORE FILE IN ANY DIRECTORY
+# ------------------------------
+**/*.log
+
+# ------------------------------
+# IGNORE FILES WITH PREFIX
+# ------------------------------
+temp*
+debug*
+
+# ------------------------------
+# IGNORE FILES WITH SUFFIX
+# ------------------------------
+*backup
+*~
+
+# ------------------------------
+# IGNORE SPECIFIC FILE PATH
+# ------------------------------
+config/secrets.json
+data/private.db
+
+# ------------------------------
+# IGNORE EVERYTHING IN FOLDER BUT KEEP FOLDER
+# ------------------------------
+logs/*
+!logs/.gitkeep
+
+# ------------------------------
+# NEGATION (UNIGNORE)
+# ------------------------------
+!important.log
+
+# ------------------------------
+# IGNORE OS FILES
+# ------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------------
+# IGNORE EDITOR FILES
+# ------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+
+# ------------------------------
+# IGNORE ENV FILES
+# ------------------------------
+.env
+.env.*
+*.env
+
+# ------------------------------
+# IGNORE COMPRESSED FILES
+# ------------------------------
+*.zip
+*.tar
+*.gz
+*.rar
+
+# ------------------------------
+# IGNORE EXECUTABLES
+# ------------------------------
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ------------------------------
+# IGNORE TEMP FILES
+# ------------------------------
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ------------------------------
+# IGNORE CACHE FILES
+# ------------------------------
+.cache/
+*.cache
+.cache-loader/
+
+# ------------------------------
+# IGNORE DATABASE FILES
+# ------------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# ------------------------------
+# IGNORE BACKUP FILES
+# ------------------------------
+*.backup
+*.old
+*.orig
+
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
